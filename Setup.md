@@ -38,3 +38,28 @@ If Good:
 sudo systemctl enable my_project
 ```
 Reboot your pi and verify it all works.
+
+
+***
+
+
+Setting a static MAC Address
+
+https://raspberrypi.stackexchange.com/questions/68513/pi-using-a-random-mac-address-after-every-reboot-how-do-i-stop-this-behavior
+
+```sudo apt-get remove network-manager```
+or
+```
+sudo nano /boot/config.txt
+``` 
+and add
+```
+smsc95xx.macaddr=B8:AA:BC:DE:F0:12
+```
+
+***
+
+Load as AP when no networks
+
+https://raspberrypi.stackexchange.com/questions/83661/pi-to-make-its-own-wlan-ap-if-not-connected-to-home-router
+https://davesteele.github.io/comitup/
