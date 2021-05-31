@@ -66,7 +66,7 @@ https://davesteele.github.io/comitup/
 https://www.raspberryconnect.com/projects/65-raspberrypi-hotspot-accesspoints/157-raspberry-pi-auto-wifi-hotspot-switch-internet
 
 
-===============
+***
 Wifi Connect
 
 https://planb.nicecupoftea.org/2019/01/11/balenas-wifi-connect-easy-wifi-for-raspberry-pis/
