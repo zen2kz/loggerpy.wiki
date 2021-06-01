@@ -66,6 +66,7 @@ https://raspberrypi.stackexchange.com/questions/83661/pi-to-make-its-own-wlan-ap
 https://davesteele.github.io/comitup/
 https://www.raspberryconnect.com/projects/65-raspberrypi-hotspot-accesspoints/157-raspberry-pi-auto-wifi-hotspot-switch-internet
 
+https://github.com/sabhiram/raspberry-wifi-conf
 
 
 ***
