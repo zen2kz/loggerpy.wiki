@@ -73,3 +73,8 @@ https://github.com/sabhiram/raspberry-wifi-conf
 Wifi Connect
 
 https://planb.nicecupoftea.org/2019/01/11/balenas-wifi-connect-easy-wifi-for-raspberry-pis/
+
+***
+RTC
+
+https://thepihut.com/blogs/raspberry-pi-tutorials/17209332-adding-a-real-time-clock-to-your-raspberry-pi
